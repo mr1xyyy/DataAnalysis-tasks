@@ -1,0 +1,13 @@
+Learner_ID,Age_years,Score,Month,Fee,Learning_mode,Team,City,Completed,Age_band,Score_band,Completed_flag
+1,19,55,0,0,Online,No,Toshkent,No,20 va kichik,60 dan kichik,0
+2,20,68,1,220,Onsite,Yes,Buxoro,No,20 va kichik,60–79,0
+3,21,82,3,300,Online,Yes,Toshkent,Yes,21–23,80 va yuqori,1
+4,22,90,4,360,Onsite,Yes,Samarqand,Yes,21–23,80 va yuqori,1
+5,23,76,2,280,Online,No,Buxoro,No,21–23,60–79,0
+6,24,88,5,400,Onsite,Yes,Toshkent,Yes,24 va katta,80 va yuqori,1
+7,20,59,1,240,Online,No,Samarqand,No,20 va kichik,60 dan kichik,0
+8,22,80,3,320,Onsite,No,Buxoro,Yes,21–23,80 va yuqori,1
+9,25,95,6,1500,Onsite,Yes,Toshkent,Yes,24 va katta,80 va yuqori,1
+10,21,72,2,260,Online,No,Samarqand,No,21–23,60–79,0
+11,23,84,4,340,Online,Yes,Buxoro,Yes,21–23,80 va yuqori,1
+12,24,65,3,310,Onsite,No,Toshkent,Yes,24 va katta,60–79,1

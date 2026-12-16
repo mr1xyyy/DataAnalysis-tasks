@@ -1,0 +1,13 @@
+Learner_ID,Age_years,Score,Month,Fee,Learning_mode,Team,City,Completed
+1,19,55,0,0,Online,No,Toshkent,No
+2,20,68,1,220,Onsite,Yes,Buxoro,No
+3,21,82,3,300,Online,Yes,Toshkent ,Yes
+4,22,90,4,360,Onsite,Yes,Samarqand,Yes
+5,23,76,2,280,Online,No,Buxoro,No
+6,24,88,5,400,Onsite,Yes,Toshkent,Yes
+7,20,59,1,240,Online,No,Samarqand,No
+8,22,80,3,320,Onsite,No,Buxoro,Yes
+9,25,95,6,1500,Onsite,Yes,Toshkent,Yes
+10,21,72,2,260,Online,No,Samarqand,No
+11,23,84,4,340,Online,Yes,Buxoro,Yes
+12,24,65,3,310,Onsite,No,Toshkent,Yes
