@@ -15,7 +15,7 @@ Jupyter daftarini ochish uchun jadvaldagi **Notebook** havolasini bosing. Kodni 
 | 10 - Seaborn va talabalar odatlari | [amaliyot-10-seaborn-odatlar](./amaliyot-10-seaborn-odatlar/) | [Ochish](./amaliyot-10-seaborn-odatlar/amaliyot-10-seaborn-odatlar.ipynb) | [student_habits_performance.csv](./amaliyot-10-seaborn-odatlar/student_habits_performance.csv) |
 | 10 - Seaborn va talabalar odatlari | [amaliyot_10_seaborn_odatlar](./amaliyot_10_seaborn_odatlar/) | [Ochish](./amaliyot_10_seaborn_odatlar/amaliyot_10_seaborn_odatlar.ipynb) | [student_habits_performance.csv](./amaliyot_10_seaborn_odatlar/student_habits_performance.csv) |
 | 11 - Vaqt qatorlari | [amaliyot_11_timeseries](./amaliyot_11_timeseries/) | [Ochish](./amaliyot_11_timeseries/amaliyot_11_timeseries.ipynb) | [daily.csv](./amaliyot_11_timeseries/daily.csv) |
-| Namunalar va mustaqil topshiriqlar | [Data_Analysis_namunalar_va_topshiriqlar](./Data_Analysis_namunalar_va_topshiriqlar/) | [Ochish](./Data_Analysis_namunalar_va_topshiriqlar/Data_Analysis_namunalar_va_topshiriqlar.ipynb) | [namuna_fayllari](./Data_Analysis_namunalar_va_topshiriqlar/namuna_fayllari/), [Student_Depression_Dataset.csv](./Data_Analysis_namunalar_va_topshiriqlar/Student_Depression_Dataset.csv), [student_profile.csv](./Data_Analysis_namunalar_va_topshiriqlar/student_profile.csv), [student_profile.json](./Data_Analysis_namunalar_va_topshiriqlar/student_profile.json), [students_clean.csv](./Data_Analysis_namunalar_va_topshiriqlar/students_clean.csv) |
+
 
 1–5-amaliyotlar uchun kerakli paketlar: `python -m pip install jupyter pandas numpy openpyxl pyarrow`. Seaborn bo'yicha 10-amaliyotning ikki nusxasi alohida papkalarda saqlangan.
 
