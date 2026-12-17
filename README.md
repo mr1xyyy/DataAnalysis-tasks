@@ -16,6 +16,8 @@ Jupyter daftarini ochish uchun jadvaldagi **Notebook** havolasini bosing. Kodni 
 | 10 - Seaborn va talabalar odatlari | [amaliyot_10_seaborn_odatlar](./amaliyot_10_seaborn_odatlar/) | [Ochish](./amaliyot_10_seaborn_odatlar/amaliyot_10_seaborn_odatlar.ipynb) | [student_habits_performance.csv](./amaliyot_10_seaborn_odatlar/student_habits_performance.csv) |
 | 11 - Vaqt qatorlari | [amaliyot_11_timeseries](./amaliyot_11_timeseries/) | [Ochish](./amaliyot_11_timeseries/amaliyot_11_timeseries.ipynb) | [daily.csv](./amaliyot_11_timeseries/daily.csv) |
 
-
 1–5-amaliyotlar uchun kerakli paketlar: `python -m pip install jupyter pandas numpy openpyxl pyarrow`. Seaborn bo'yicha 10-amaliyotning ikki nusxasi alohida papkalarda saqlangan.
 
+## Sertifikat
+
+[![Sertifikat](./certificate/image.png)](./certificate/image.png)
