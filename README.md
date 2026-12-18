@@ -14,7 +14,7 @@ Jupyter daftarini ochish uchun jadvaldagi **Notebook** havolasini bosing. Kodni 
 | 08 - Matplotlib | [amaliyot_08_matplotlib](./amaliyot_08_matplotlib/) | [Ochish](./amaliyot_08_matplotlib/amaliyot_08_matplotlib.ipynb) | - |
 | 10 - Seaborn va talabalar odatlari | [amaliyot-10-seaborn-odatlar](./amaliyot-10-seaborn-odatlar/) | [Ochish](./amaliyot-10-seaborn-odatlar/amaliyot-10-seaborn-odatlar.ipynb) | [student_habits_performance.csv](./amaliyot-10-seaborn-odatlar/student_habits_performance.csv) |
 | 11 - Vaqt qatorlari | [amaliyot_11_timeseries](./amaliyot_11_timeseries/) | [Ochish](./amaliyot_11_timeseries/amaliyot_11_timeseries.ipynb) | [daily.csv](./amaliyot_11_timeseries/daily.csv) |
-| 12 - Eda |[amaliyot_12_eda](./amaliyot_12_eda/)|[Ochish](./amaliyot_12_eda/amaliyot_12_eda.ipynb)|[kvartiralar.csv](./amaliyot-12-eda/kvartiralar.csv) [tekshiruv.py](./amaliyot-12-eda/tekshiruv.py)|
+| 12 - Eda |[amaliyot_12_eda](./amaliyot-12-eda/)|[Ochish](./amaliyot-12-eda/amaliyot_12_eda.ipynb)|[kvartiralar.csv](./amaliyot-12-eda/kvartiralar.csv) [tekshiruv.py](./amaliyot-12-eda/tekshiruv.py)|
 
 1–5-amaliyotlar uchun kerakli paketlar: `python -m pip install jupyter pandas numpy openpyxl pyarrow`. Seaborn bo'yicha 10-amaliyotning ikki nusxasi alohida papkalarda saqlangan.
 
