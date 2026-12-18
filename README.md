@@ -13,7 +13,6 @@ Jupyter daftarini ochish uchun jadvaldagi **Notebook** havolasini bosing. Kodni 
 | 07 - Statistika | [amaliyot-07-statistika](./amaliyot-07-statistika/) | [Ochish](./amaliyot-07-statistika/amaliyot-07-statistika.ipynb) | - |
 | 08 - Matplotlib | [amaliyot_08_matplotlib](./amaliyot_08_matplotlib/) | [Ochish](./amaliyot_08_matplotlib/amaliyot_08_matplotlib.ipynb) | - |
 | 10 - Seaborn va talabalar odatlari | [amaliyot-10-seaborn-odatlar](./amaliyot-10-seaborn-odatlar/) | [Ochish](./amaliyot-10-seaborn-odatlar/amaliyot-10-seaborn-odatlar.ipynb) | [student_habits_performance.csv](./amaliyot-10-seaborn-odatlar/student_habits_performance.csv) |
-| 10 - Seaborn va talabalar odatlari | [amaliyot_10_seaborn_odatlar](./amaliyot_10_seaborn_odatlar/) | [Ochish](./amaliyot_10_seaborn_odatlar/amaliyot_10_seaborn_odatlar.ipynb) | [student_habits_performance.csv](./amaliyot_10_seaborn_odatlar/student_habits_performance.csv) |
 | 11 - Vaqt qatorlari | [amaliyot_11_timeseries](./amaliyot_11_timeseries/) | [Ochish](./amaliyot_11_timeseries/amaliyot_11_timeseries.ipynb) | [daily.csv](./amaliyot_11_timeseries/daily.csv) |
 
 1–5-amaliyotlar uchun kerakli paketlar: `python -m pip install jupyter pandas numpy openpyxl pyarrow`. Seaborn bo'yicha 10-amaliyotning ikki nusxasi alohida papkalarda saqlangan.
